@@ -1,0 +1,11 @@
+{
+  "name": "game-studio-skills",
+  "owner": { "name": "Game Studio Skills" },
+  "plugins": [
+    {
+      "name": "game-studio-skills",
+      "source": "./",
+      "description": "Game developer and game 3D modeler skills for Roblox, Unity, Unreal and Blender."
+    }
+  ]
+}

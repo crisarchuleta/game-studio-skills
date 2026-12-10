@@ -1,0 +1,6 @@
+{
+  "name": "game-studio-skills",
+  "version": "1.0.0",
+  "description": "A professional game developer (Roblox, Unity, Unreal) and a game 3D modeler (Blender) for Claude, built from lessons paid for across many real game projects. Lean instructions with reference files loaded only when needed, to save usage.",
+  "keywords": ["roblox", "luau", "unity", "unreal", "blender", "gamedev", "3d-modeling"]
+}

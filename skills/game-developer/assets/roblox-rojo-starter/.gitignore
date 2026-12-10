@@ -1,0 +1,25 @@
+# Roblox build outputs (Rojo builds these from src/)
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+*.rbxlx.lock
+sourcemap.json
+
+# Blender backups and autosaves
+*.blend1
+*.blend2
+*.blend@
+*.blend~
+
+# Large intermediate files (keep final exports in assets/)
+*.tmp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
