@@ -34,10 +34,10 @@ mkdir -p ~/.claude/skills
 cp -r skills/game-developer skills/game-3d-modeler ~/.claude/skills/
 ```
 
-Or, if this folder is in a GitHub repo, install it as a plugin:
+Or install it as a plugin straight from GitHub:
 
 ```
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add crisarchuleta/game-studio-skills
 /plugin install game-studio-skills@game-studio-skills
 ```
 
